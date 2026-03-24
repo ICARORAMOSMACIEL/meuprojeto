@@ -255,6 +255,14 @@ Estes prompts podem ser utilizados para aprofundar ou revisar os tópicos aborda
   - "Quais as implicações da IA para o papel do despachante aduaneiro até 2025?"
 
 ## Referências
+[1]: Logística Internacional e Aduaneira -
+[2] Regimes Aduaneiros Especiais e Logística Internacional -
+[3] Logística Internacional: Como Funciona e Atores da Operação -
+[4] Logística 4.0 e Cadeia de Suprimentos: Avanços Tecnológicos e Desafios (2025 ) -
+[5] Inteligência Artificial na Logística da Usiminas: Otimização de Transporte -
+[6] O Impacto da Inteligência Artificial na Gestão do Comércio Exterior (2025 ) -
+[7] Modernização no Despacho Aduaneiro: IA e a Transformação do Desembaraço -
+
 
 [1]: https://proedu.rnp.br/bitstream/handle/123456789/1364/Logistica_internacional_aduaneira.pdf "Logística Internacional e Aduaneira -"
 
