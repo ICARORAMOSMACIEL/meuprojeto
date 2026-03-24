@@ -1,6 +1,6 @@
 # Repositório: Inteligência Artificial na Logística Internacional e Aduaneira
 
-Este repositório foi desenvolvido para o desafio da DIO, demonstrando maturidade técnica e seguindo as diretrizes preestabelecida. Ele aborda o impacto da Inteligência Artificial e tecnologias na otimização da logística internacion nal e dos processos aduaneiros, com foco nas tendências e desenvolvimentos para o período de 2024-2025.
+Este repositório foi desenvolvido para o desafio da DIO, demonstrando maturidade técnica e seguindo as diretrizes preestabelecida. Ele aborda o impacto da Inteligência Artificial e tecnologias na otimização da logística internacionnal e dos processos aduaneiros, com foco nas tendências e desenvolvimentos para o período de 2024-2025.
 
 ## Contexto e Objetivos
 
@@ -64,13 +64,13 @@ Abaixo estão as fontes selecionadas e utilizadas como base para este estudo, in
 
 - **Resumo:** Explora o uso de ferramentas disruptivas para redefinir a transparência e segurança nos processos de importação e exportação.
 
-## Engenharia de Prompts e "Cicatrizes"
+## Prompts e "Cicatrizes"
 
 Nesta seção, está documentado as perguntas estratégicas elaboradas, as variações de prompts testadas e as dificuldades encontradas (as 'cicatrizes') para extrair as melhores respostas da IA sobre o tema **'O Impacto da Inteligência Artificial na Logística Internacional e Processos Aduaneiros (2024-2025)'**.
 
 ### Perguntas Estratégicas
 
-Para guiar a pesquisa e a interação com a IA, definimos as seguintes perguntas estratégicas:
+Para guiar a pesquisa e a interação com a IA, perguntas estratégicas escolhidas:
 
 1. Quais são as principais aplicações da Inteligência Artificial na logística internacional e nos processos aduaneiros atualmente?
 
@@ -82,9 +82,9 @@ Para guiar a pesquisa e a interação com a IA, definimos as seguintes perguntas
 
 1. Como a IA pode contribuir para a sustentabilidade, redução de custos e conformidade regulatória na gestão de transportes e volumes internacionais?
 
-### Variações de Prompts e 'Cicatrizes' (Troubleshooting)
+### Variações de Prompts
 
-A seguir, apresentamos exemplos de prompts testados e as dificuldades enfrentadas para obter respostas satisfatórias, juntamente com as referências que ajudaram a refinar as interações.
+Exemplos de prompts testados e as dificuldades enfrentadas para obter respostas satisfatórias, juntamente com as referências que ajudaram a refinar as interações.
 
 #### Prompt 1: Aplicações Atuais da IA na Logística Internacional
 
